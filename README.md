@@ -34,3 +34,6 @@ Libraries load from jsDelivr: three.js 0.170, GSAP 3.13 (ScrollTrigger, Flip), L
 | `step7.js` | Camera lens |
 | `step5.js` | Desktop, letterpress, studio desk |
 | `step6.js` | Paper fold, performance, dome footer |
+
+## Deploy (GitHub Pages)
+Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`. The site is served at `https://<user>.github.io/<repo>/`. `.nojekyll` makes Pages serve the files as-is.
